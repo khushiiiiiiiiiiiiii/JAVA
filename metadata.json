@@ -1,0 +1,6 @@
+{
+  "name": "Six Eyes Java",
+  "description": "An interactive Java and Data Structures mastery academy mentored by Gojo Satoru, featuring a complete 8-module curriculum, interactive visualizations, AI tutoring, code review, and full source ZIP export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
